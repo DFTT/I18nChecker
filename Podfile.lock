@@ -4,7 +4,7 @@ PODS:
     - ZIPFoundation (~> 0.9.11)
   - RegexKitLite (4.0.0)
   - XMLCoder (0.11.1)
-  - ZIPFoundation (0.9.19)
+  - ZIPFoundation (0.9.20)
 
 DEPENDENCIES:
   - CoreXLSX
@@ -30,8 +30,8 @@ SPEC CHECKSUMS:
   CoreXLSX: f9a7a70b509150ceb675b05877b7ac041a587030
   RegexKitLite: 42f37faf73848ee36051d6ca2aedbe8e06f191fe
   XMLCoder: c4638336674de7ba279cd23f2005817d69f538e0
-  ZIPFoundation: b8c29ea7ae353b309bc810586181fd073cb3312c
+  ZIPFoundation: dfd3d681c4053ff7e2f7350bc4e53b5dba3f5351
 
-PODFILE CHECKSUM: 7ccad60839faf9eb6cfdf6cc4a99d15ea148a4b8
+PODFILE CHECKSUM: a1a97486878b19b295f1b0f8a1ca14f892087f4e
 
-COCOAPODS: 1.15.2
+COCOAPODS: 1.17.0
